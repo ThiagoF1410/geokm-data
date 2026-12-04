@@ -1,0 +1,42 @@
+name: Atualizar malha DER-SP
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 9 * * 1"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: atualizar-malha-der
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Baixar o repositório
+        uses: actions/checkout@v4
+
+      - name: Preparar o Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Verificar e converter a base oficial
+        run: python atualizar_publicacao.py
+
+      - name: Publicar somente quando houver alteração
+        shell: bash
+        run: |
+          if git diff --quiet; then
+            echo "A malha oficial não mudou."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add malha_der.gkm malha.json ATRIBUICAO.md
+          git commit -m "Atualiza malha oficial do DER-SP"
+          git push
