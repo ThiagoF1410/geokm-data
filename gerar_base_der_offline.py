@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import html
 import math
+import os
 import re
 import struct
 import sys
@@ -29,7 +30,7 @@ FONTE = (
     "DER-SP - Sistema Rodoviario Estadual - "
     "https://dadosabertos.sp.gov.br/dataset/sistema-rodoviario-estadual"
 )
-VERSAO = "2026.11.30"
+VERSAO = os.environ.get("GEOKM_BASE_VERSION", "2026.11.30")
 
 
 @dataclass
