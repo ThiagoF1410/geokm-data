@@ -1,9 +1,11 @@
 {
-  "versao": "2026.11.30",
-  "data": "30/11/2026",
+  "versao": "2026.12.04",
+  "data": "04/12/2026",
   "tamanho": 901538,
   "arquivo": "https://raw.githubusercontent.com/ThiagoF1410/geokm-data/main/malha_der.gkm",
-  "sha256": "fb1f6ab51b0fde9772e9ebc61d95038849e2c142ba5fd57103e5022685ce7703",
+  "sha256": "594f0d195085465272f59ba4cdf5cc6ade08ca1f0a1ce1b623dd539d397bb82d",
+  "sha256_origem": "47f4ef6c14182dffe4247fdbf4dc788f49ef1095c2e3d4a25ee5bb54f9fc11fa",
+  "fonte": "https://dersp.der.sp.gov.br/WebSite/Arquivos/DadosAbertos/MalhaRodoviariaEstadual/MalhaRodoviariaEstadual/Sistema%20Rodovi%C3%A1rio%20Estadual.kmz",
   "obrigatoria": false,
   "descricao": "Malha oficial do Sistema Rodoviário Estadual do DER-SP"
 }

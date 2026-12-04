@@ -10,7 +10,7 @@ Licença: [Creative Commons Attribution 4.0](https://creativecommons.org/license
 
 Arquivo de origem: Sistema Rodoviário Estadual KMZ
 
-Versão do recurso utilizada pelo GeoKM: `2026.11.30`
+Versão do recurso utilizada pelo GeoKM: `2026.12.04`
 
 Os dados foram convertidos para um formato binário compacto próprio do GeoKM.
 As sugestões de rodovia e quilômetro devem ser confirmadas pelo usuário em campo.
