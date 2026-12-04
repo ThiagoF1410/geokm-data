@@ -1,0 +1,9 @@
+{
+  "versao": "2026.11.30",
+  "data": "30/11/2026",
+  "tamanho": 901538,
+  "arquivo": "https://raw.githubusercontent.com/ThiagoF1410/geokm-data/main/malha_der.gkm",
+  "sha256": "fb1f6ab51b0fde9772e9ebc61d95038849e2c142ba5fd57103e5022685ce7703",
+  "obrigatoria": false,
+  "descricao": "Malha oficial do Sistema Rodoviário Estadual do DER-SP"
+}
